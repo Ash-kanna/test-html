@@ -1,0 +1,87 @@
+body {
+    overflow-y: auto;
+    transition: background-color 0.3s, color 0.3s;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    margin-top: 6rem; /* Adjust based on nav height */
+    margin-bottom: 100rem;
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100; /* Ensures nav stays above other content */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+}
+
+nav ul{
+    list-style-type: none;
+    overflow-y: hidden;
+    margin: 0;
+    padding: 2rem;
+    display:flex;
+}
+
+nav ul li{
+    margin: 0 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+body.dark-mode {
+    background-color: #495E49;
+    color: #DEDEDE;
+}
+
+body.dark-mode nav {
+    background-color: #324132;
+}
+
+body.dark-mode nav ul li a{
+    color: #ffffff;
+}
+
+
+body.light-mode {
+    background-color:#FFF ;
+    color: #495E49;
+}
+
+body.light-mode nav {
+    background-color: #495E49;
+}
+
+body.light-mode nav ul li a{
+    color: #fff;
+}
+
+button {
+    z-index: 1010; /* Ensure button is above nav */
+    position: fixed;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+}
+table {
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 200px;
+    align-self: center;
+    justify-self: center;
+    border-spacing: 2rem;
+}
+
+.main-1 {
+    padding-top: 2rem; ;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    
+}

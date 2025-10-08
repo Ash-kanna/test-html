@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hjem</title>
+</head>
+<body class="light-mode">
+    <nav>
+        <ul>
+            <li><a href="index.html">Hjem</a></li>
+            <li><a href="tabell.html">Tabell</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+        </ul>
+    </nav>
+    <button id="theme-toggle">Switch to Dark Mode</button>
+    <div class="main-1">
+        <h1>Tabell side</h1>
+        <table>
+                <caption> <h3> Test tabel </h3> </caption>
+                <tr>
+                    <th>  Produkt  </th>
+                    <th>Pris  </th>
+                </tr>
+                <tr>
+                    <td>Produkt 1</td>
+                    <td> Pris 1</td>
+                </tr>
+                <tr>
+                    <td>Produkt 2</td>
+                    <td>Pris 2</td>
+                </tr>
+            </table>
+            <tfoot>
+                <summary> Tester tabel som inneholder eksempel produkt og priser</summary>
+            </tfoot>
+    </div>
+    
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+        if (body.classList.contains('light-mode')) {
+        body.classList.replace('light-mode', 'dark-mode');
+        toggleButton.textContent = 'Switch to Light Mode';
+        } else {
+        body.classList.replace('dark-mode', 'light-mode');
+        toggleButton.textContent = 'Switch to Dark Mode';
+        }
+        });
+    </script>
+</body>
+</html>
